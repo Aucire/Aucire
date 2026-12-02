@@ -1,3 +1,4 @@
+[![Aucire's GitHubCard](https://githubcard.com/Aucire.svg?d=cJqPSQaGLlkv)](https://githubcard.com/Aucire/card?utm_source=github&utm_medium=readme)
 <p align="center">
   <a href="https://github.com/Aucire">
     <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=794&text=Hello!%20I'm%20James%20Osire" alt="Hello! I&#39;m James Osire" />
