@@ -58,7 +58,7 @@ Full-stack software engineer and Control &amp; Instrumentation Engineering stude
   <a href="mailto:jamesandaro0@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-[![Aucire's GitHubCard](https://githubcard.com/Aucire.svg?d=cJqPSQaGLlkv)](https://githubcard.com/Aucire/card?utm_source=github&utm_medium=readme)
+[![Aucire's GitHubCard](https://githubcard.com/Aucire.svg?d=eebi2sMuxZ9v)](https://githubcard.com/Aucire/card?utm_source=github&utm_medium=readme)
 
 ### 📊 GitHub Stats
 
