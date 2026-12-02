@@ -1,4 +1,4 @@
-
+[![Aucire's GitHubCard](https://githubcard.com/Aucire.svg?d=cJqPSQaGLlkv)](https://githubcard.com/Aucire/card?utm_source=github&utm_medium=readme)
 <p align="center">
   <a href="https://github.com/Aucire">
     <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=794&text=Hello!%20I'm%20James%20Osire" alt="Hello! I&#39;m James Osire" />
@@ -49,7 +49,6 @@ Full-stack software engineer and Control &amp; Instrumentation Engineering stude
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
 </p>
-[![Aucire's GitHubCard](https://githubcard.com/Aucire.svg?d=cJqPSQaGLlkv)](https://githubcard.com/Aucire/card?utm_source=github&utm_medium=readme)]
 
 ### 🔗 Connect With Me
 
